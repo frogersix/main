@@ -1,0 +1,47 @@
+#hotel-access-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(0, 0, 0, .75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.hotel-popup {
+  background: white;
+  color: #222;
+  padding: 30px;
+  border-radius: 14px;
+  max-width: 380px;
+  width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.hotel-popup button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#hotel-yes {
+  background: #1677ff;
+  color: white;
+}
+
+#hotel-no {
+  background: #eee;
+  color: #222;
+}
+
+#hotel-status {
+  font-size: 13px;
+}
