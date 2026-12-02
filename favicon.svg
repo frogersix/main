@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Mountain Streams monogram: five-petal apple blossom on a plum disc, letters MS in the centre -->
+  <circle cx="32" cy="32" r="32" fill="#3B1F3A"/>
+  <g fill="#F2D4D7">
+    <ellipse cx="32" cy="17" rx="8.5" ry="11"/>
+    <ellipse cx="32" cy="17" rx="8.5" ry="11" transform="rotate(72 32 32)"/>
+    <ellipse cx="32" cy="17" rx="8.5" ry="11" transform="rotate(144 32 32)"/>
+    <ellipse cx="32" cy="17" rx="8.5" ry="11" transform="rotate(216 32 32)"/>
+    <ellipse cx="32" cy="17" rx="8.5" ry="11" transform="rotate(288 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="12" fill="#3B1F3A"/>
+  <path d="M22.8 37V27l3.6 5.6L30 27v10M40.6 28.4c-.7-.9-1.8-1.4-3.2-1.4-1.9 0-3.3 1-3.3 2.5 0 1.6 1.5 2.1 3.4 2.6 2 .5 3.5 1.2 3.5 2.8 0 1.5-1.5 2.6-3.5 2.6-1.5 0-2.8-.6-3.7-1.6" fill="none" stroke="#FBF6EF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
