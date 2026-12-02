@@ -2,46 +2,79 @@
   position: fixed;
   inset: 0;
   z-index: 999999;
-  background: rgba(0, 0, 0, .75);
+  background: rgba(15, 11, 14, 0.82);
+  backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 20px;
-  font-family: Arial, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .hotel-popup {
-  background: white;
-  color: #222;
-  padding: 30px;
-  border-radius: 14px;
-  max-width: 380px;
+  background: #231920;
+  color: #e6dfd8;
+  padding: 32px 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(230, 223, 216, 0.14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  max-width: 400px;
   width: 100%;
   text-align: center;
   box-sizing: border-box;
 }
 
+.hotel-popup h2 {
+  margin: 6px 0 12px;
+  font-size: 26px;
+  font-weight: 500;
+  color: #f3ede6;
+}
+
+.hotel-popup p {
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(230, 223, 216, 0.78);
+}
+
 .hotel-popup button {
   display: block;
   width: 100%;
-  padding: 13px;
+  padding: 13px 16px;
   margin-top: 12px;
-  border: 0;
-  border-radius: 8px;
+  border-radius: 10px;
   cursor: pointer;
   font-size: 15px;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
 }
 
 #hotel-yes {
-  background: #1677ff;
-  color: white;
+  background: #84965b;
+  color: #161210;
+  border: 1px solid #84965b;
+}
+
+#hotel-yes:hover {
+  background: #93a667;
+  border-color: #93a667;
 }
 
 #hotel-no {
-  background: #eee;
-  color: #222;
+  background: transparent;
+  color: #d8cfc6;
+  border: 1px solid rgba(230, 223, 216, 0.24);
+}
+
+#hotel-no:hover {
+  background: rgba(230, 223, 216, 0.08);
+  border-color: rgba(230, 223, 216, 0.4);
 }
 
 #hotel-status {
+  margin-top: 14px;
   font-size: 13px;
+  color: #b7ae63;
 }
